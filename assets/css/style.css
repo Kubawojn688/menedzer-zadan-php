@@ -1,0 +1,44 @@
+
+/* TaskFlow - Main Styles */
+
+:root {
+    --primary: #7567e8;
+    --dark: #171b2e;
+    --background: #f5f6fa;
+    --text: #202438;
+    --muted: #9298aa;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+button, input, select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: min(1200px, 92%);
+    margin: auto;
+}
+
+.hidden {
+    display: none !important;
+}
